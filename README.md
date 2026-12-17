@@ -18,7 +18,7 @@ Built at the **JSOMxGS hackathon** at UT Dallas for the challenge *"Navigating t
 
 ## My role
 
-<!-- TODO (Ash): one or two lines on what you built and who your teammates were -->
+I was the team lead in a group of three. I set the product direction and coordinated the build through to the hackathon demo.
 
 ## Tech stack
 
